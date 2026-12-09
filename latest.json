@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "13.2.0",
-      "installer": "GDS-MIP-Application-13.2.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v13.2.0/GDS-MIP-Application-13.2.0-win-x64-Setup.exe",
-      "sha256": "cf21643672837e5babe862e34d5c0f766b173d84c3b9e94d94b6b81ce245bf8b",
-      "notes": "The Tenant Configuration Baseline: the discovery scan gathers the current value of every Microsoft 365 setting it can read, one page\r\nshows the customer's settings and compares the customers you tick, and the settings they have in common export as a report.\r\nDatabase: schema **V0023** (unchanged). Decision L-129 in [DECISIONS.md](../DECISIONS.md).\r\n\r\n- **Gathered by the scan.** Discovery › Discovery Scan has a new part, **Tenant configuration** (letter T), and every in-depth scan\r\n  includes it. It reads every Microsoft365DSC resource (Microsoft365DSC 2.26.1202.1) the scan can read: 417 of 541 resources and\r\n  7,105 of their 8,748 settings, through 115 Microsoft Graph reads and 173 read-only Exchange Online, Security & Compliance and Teams\r\n  cmdlets (the existing PowerShell collector, PowerShell 7 and a certificate on the Read registration). The other 124 resources are\r\n  listed with the reason: one item per user, group, mailbox, team or site; SharePoint through PnP; Power Platform, Azure and Azure\r\n  DevOps; or no read command. Settings whose name suggests a secret are never stored. A read the Read registration has no permission\r\n  for shows as Forbidden on that resource; the registration is not changed in this release.\r\n- **Baselines › Tenant Configuration Baseline.** The Customer zone shows the selected customer's settings (service, resource, instance,\r\n  setting, value, status) with search and a service filter, and exports them as .csv, .json, .html, .pdf or .txt with the customer and\r\n  the date the scan read them. The Fleet zone compares the customers you tick side by side: all settings, the ones the same in all, or\r\n  the ones that differ (missing counts as different). **Export Comparison** writes the table; **Export Common Settings** writes the\r\n  report of the settings every compared customer has with the same value.\r\n- **Scan type.** With sixteen parts, a part scan of every part but one is stored as \"Parts:-X\" (every part but X) so it fits the\r\n  20-character column. Older versions reading such a run in a shared database show it as a scan of part X only.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v13.2.0",
+      "version": "13.3.0",
+      "installer": "GDS-MIP-Application-13.3.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v13.3.0/GDS-MIP-Application-13.3.0-win-x64-Setup.exe",
+      "sha256": "1339b3c2ab462c46e88ede3ac35e4e9e609dca77b9eb83c8fdd4a09c1671c0d6",
+      "notes": "Monkey365 rule checks, one GDS MIP Agent app per customer tenant, stored credentials picked per tenant, the Organization Passphrase,\r\nconfiguration drift and the TrustM365 ideas, in one release. Database: schema **V0024** (new: the client ID of stored credentials).\r\nDecisions L-130 to L-137 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v13.3.0",
       "minimumVersion": null
     }
   }
