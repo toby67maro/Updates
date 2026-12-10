@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "13.5.0",
-      "installer": "GDS-MIP-Application-13.5.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v13.5.0/GDS-MIP-Application-13.5.0-win-x64-Setup.exe",
-      "sha256": "137e27a11bd1cc1ce7e65deab81761aa44015fa0d5b90e65eabfef9d5de7d265",
-      "notes": "Unbuilt pages: Settings › Integrations and every page that still said \"not built yet\" (the old 13.5.0 and 13.7.0, L-138). Database:\r\nno schema change (still **V0024**). Decisions L-141 to L-143 in [DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v13.5.0",
+      "version": "13.6.0",
+      "installer": "GDS-MIP-Application-13.6.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v13.6.0/GDS-MIP-Application-13.6.0-win-x64-Setup.exe",
+      "sha256": "553168faf4096b077661eb3197fae594ff8f1bd21a97e591dc1900323c0c7d89",
+      "notes": "Nicer charts, Executive View first (asked by Toby, 2026-12-10, with two example dashboards). Database: no schema change (still\r\n**V0024**). Decision L-144 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v13.6.0",
       "minimumVersion": null
     }
   }
