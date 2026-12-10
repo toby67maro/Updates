@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "13.6.0",
-      "installer": "GDS-MIP-Application-13.6.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v13.6.0/GDS-MIP-Application-13.6.0-win-x64-Setup.exe",
-      "sha256": "553168faf4096b077661eb3197fae594ff8f1bd21a97e591dc1900323c0c7d89",
-      "notes": "Nicer charts, Executive View first (asked by Toby, 2026-12-10, with two example dashboards). Database: no schema change (still\r\n**V0024**). Decision L-144 in [DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v13.6.0",
+      "version": "13.7.0",
+      "installer": "GDS-MIP-Application-13.7.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v13.7.0/GDS-MIP-Application-13.7.0-win-x64-Setup.exe",
+      "sha256": "4290ba472f80f9834fbff394af1425e2bf59400b5473591b1c68b2cc8da5d37d",
+      "notes": "ConnectWise tickets, agreements and configurations; the Executive View's help desk and recurring revenue; current values on portal pages\r\n(roadmap items 7, 8 and part of 11). Database: no schema change (still **V0024**). Decisions L-145 and L-146 in\r\n[DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v13.7.0",
       "minimumVersion": null
     }
   }
