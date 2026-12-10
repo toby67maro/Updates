@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "13.8.0",
-      "installer": "GDS-MIP-Application-13.8.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v13.8.0/GDS-MIP-Application-13.8.0-win-x64-Setup.exe",
-      "sha256": "0b87129d8060c82ddcd8cb9795d9818d04f5ba5afeb9f7a6fdaef2b346394c05",
-      "notes": "Framework pages for NIST SP 800-171, CMMC Level 1, CIS Microsoft 365 and SMB1001; every attack surface reduction rule as a parameter with\r\nits current value; page load timing (roadmap items 3, 4, 6, 10 and 13). This release combines the planned 13.8.0 and 13.9.0 (Toby,\r\n2026-12-10). Database: no schema change (still **V0024**). Decisions L-147 and L-148 in [DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v13.8.0",
+      "version": "13.9.0",
+      "installer": "GDS-MIP-Application-13.9.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v13.9.0/GDS-MIP-Application-13.9.0-win-x64-Setup.exe",
+      "sha256": "b80a938dfe2b898d63ea3f717968f785c045de3bbaf87a8f98e3302a81aed294",
+      "notes": "The spelling, wording, naming and button-alignment fixes Toby approved on 2026-12-10, and two fixes he reported the same day (Executive\r\nView on its own, theme swatches). Database: no schema change (still **V0024**). Decisions L-149 and L-150 in\r\n[DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v13.9.0",
       "minimumVersion": null
     }
   }
