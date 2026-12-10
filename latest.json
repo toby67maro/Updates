@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "13.7.0",
-      "installer": "GDS-MIP-Application-13.7.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v13.7.0/GDS-MIP-Application-13.7.0-win-x64-Setup.exe",
-      "sha256": "4290ba472f80f9834fbff394af1425e2bf59400b5473591b1c68b2cc8da5d37d",
-      "notes": "ConnectWise tickets, agreements and configurations; the Executive View's help desk and recurring revenue; current values on portal pages\r\n(roadmap items 7, 8 and part of 11). Database: no schema change (still **V0024**). Decisions L-145 and L-146 in\r\n[DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v13.7.0",
+      "version": "13.8.0",
+      "installer": "GDS-MIP-Application-13.8.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v13.8.0/GDS-MIP-Application-13.8.0-win-x64-Setup.exe",
+      "sha256": "0b87129d8060c82ddcd8cb9795d9818d04f5ba5afeb9f7a6fdaef2b346394c05",
+      "notes": "Framework pages for NIST SP 800-171, CMMC Level 1, CIS Microsoft 365 and SMB1001; every attack surface reduction rule as a parameter with\r\nits current value; page load timing (roadmap items 3, 4, 6, 10 and 13). This release combines the planned 13.8.0 and 13.9.0 (Toby,\r\n2026-12-10). Database: no schema change (still **V0024**). Decisions L-147 and L-148 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v13.8.0",
       "minimumVersion": null
     }
   }
