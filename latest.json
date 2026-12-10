@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "14.0.0",
-      "installer": "GDS-MIP-Application-14.0.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v14.0.0/GDS-MIP-Application-14.0.0-win-x64-Setup.exe",
-      "sha256": "24411536c537ccdfb1904c1e4f6ac84e54f1dac3900fef62bd6a7d985cd29295",
-      "notes": "Setup a New Customer with one shared New Customer form, a ConnectWise workspace with Create Ticket, and twice as many themes, asked by\r\nToby on 2026-12-10. Database: no schema change (still **V0024**). Decisions L-152 to L-155 in [DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v14.0.0",
+      "version": "14.1.0",
+      "installer": "GDS-MIP-Application-14.1.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v14.1.0/GDS-MIP-Application-14.1.0-win-x64-Setup.exe",
+      "sha256": "084c535cefc18320ad945a33018917d5731b86d903c71ada6e287dc6f7e7b5af",
+      "notes": "Every credential in the shared database, each customer and settings task in one place, and a Deploy M365 Tenant workspace that orders\r\na new customer tenant through Pax8. Toby chose all three on 2026-12-10 and asked for them in one release. Database: no schema change\r\n(still **V0024**). Decisions L-156 to L-159 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v14.1.0",
       "minimumVersion": null
     }
   }
