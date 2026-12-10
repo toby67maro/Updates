@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "13.10.1",
-      "installer": "GDS-MIP-Application-13.10.1-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v13.10.1/GDS-MIP-Application-13.10.1-win-x64-Setup.exe",
-      "sha256": "6808f0e758fb242d1b91e17c423eb30d7a715b51ed2e5fe8289bd5c430a3acdd",
-      "notes": "A fix for registering a customer tenant. Database: schema **V0024** (unchanged).\r\n\r\n- **AADSTS700016 when registering a tenant.** Add Customer › Register Automatically and Update Permissions sign the administrator in with\r\n  a public-client app before they look for the GDS MIP Agent app. If the ConnectWise client ID (f41f250c-…) had been saved as the\r\n  Administrator App Client ID or the Sign-in App Client ID in Settings › Integrations before 13.3.0 stopped that, Microsoft's sign-in\r\n  failed with \"AADSTS700016: Application with identifier 'f41f250c-…' was not found\" in every tenant. The ConnectWise client ID is not a\r\n  Microsoft Entra app, so the app now ignores it there and signs in with Microsoft's public client (Microsoft Graph Command Line Tools).\r\n  After the sign-in nothing changed: the app finds GDS MIP Agent by name (then the old GDS Secure Plus Read and legacy names) and creates\r\n  it only when the tenant has none.\r\n- To tidy the setting, clear Settings › Integrations › Administrator App Client ID and save; until then it is shown but not used.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v13.10.1",
+      "version": "14.0.0",
+      "installer": "GDS-MIP-Application-14.0.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v14.0.0/GDS-MIP-Application-14.0.0-win-x64-Setup.exe",
+      "sha256": "24411536c537ccdfb1904c1e4f6ac84e54f1dac3900fef62bd6a7d985cd29295",
+      "notes": "Setup a New Customer with one shared New Customer form, a ConnectWise workspace with Create Ticket, and twice as many themes, asked by\r\nToby on 2026-12-10. Database: no schema change (still **V0024**). Decisions L-152 to L-155 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v14.0.0",
       "minimumVersion": null
     }
   }
