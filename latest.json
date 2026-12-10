@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "13.3.0",
-      "installer": "GDS-MIP-Application-13.3.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v13.3.0/GDS-MIP-Application-13.3.0-win-x64-Setup.exe",
-      "sha256": "1339b3c2ab462c46e88ede3ac35e4e9e609dca77b9eb83c8fdd4a09c1671c0d6",
-      "notes": "Monkey365 rule checks, one GDS MIP Agent app per customer tenant, stored credentials picked per tenant, the Organization Passphrase,\r\nconfiguration drift and the TrustM365 ideas, in one release. Database: schema **V0024** (new: the client ID of stored credentials).\r\nDecisions L-130 to L-137 in [DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v13.3.0",
+      "version": "13.4.0",
+      "installer": "GDS-MIP-Application-13.4.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v13.4.0/GDS-MIP-Application-13.4.0-win-x64-Setup.exe",
+      "sha256": "d7bc46d6f8e5b0030e77b4690559b06c74d348c1a0103a09e53302cf6ad4a579",
+      "notes": "Tenant configuration: configuration snapshots and drift detection, Build from Tenant and your own frameworks, in one release (the old\r\n13.4.0 and 13.6.0, L-138). Database: no schema change (still **V0024**). Decisions L-138 to L-140 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v13.4.0",
       "minimumVersion": null
     }
   }
