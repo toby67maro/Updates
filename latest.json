@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "15.1.0",
-      "installer": "GDS-MIP-Application-15.1.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v15.1.0/GDS-MIP-Application-15.1.0-win-x64-Setup.exe",
-      "sha256": "0eb6fa382a2252bb567edc74987f97a432aa466e6514106f91ae3cf5288bf52b",
-      "notes": "Screen-Share Mode now hides exactly what the role matrix marks, reviewed row by row, instead of going by page and card names. This\r\nfinishes the leftover of 14.6.0 (roles, modes and visibility). Database: no schema change (still **V0024**). Decision L-168 in\r\n[DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.1.0",
+      "version": "15.2.0",
+      "installer": "GDS-MIP-Application-15.2.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v15.2.0/GDS-MIP-Application-15.2.0-win-x64-Setup.exe",
+      "sha256": "d794d52c14254d5e5284029ed9fe7c8ce46ee552ec0593241ca39f375afc414a",
+      "notes": "Groups, Teams and channels join the action engine of 15.0.0: one item at a time or from a CSV, with a dry run, results per row, resume\r\nand undo. Database: no schema change (still **V0024**). Decision L-169 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.2.0",
       "minimumVersion": null
     }
   }
