@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "15.3.0",
-      "installer": "GDS-MIP-Application-15.3.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v15.3.0/GDS-MIP-Application-15.3.0-win-x64-Setup.exe",
-      "sha256": "ed39b94164149d538c6fb57f435443510975c0d30f0acb47fd61813a5c55eff7",
-      "notes": "The scheduling computer now looks after the application database: nightly backups with a test restore, a weekly integrity check,\r\nclean-up of old snapshots and history, and alerts when any of it fails or the database grows fast or slows down. Toby picked this on\r\n2026-12-10; it was split out of version 15.0 to be built in parallel. Database: no schema change (still **V0025**). Decision L-171 in\r\n[DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.3.0",
+      "version": "15.4.0",
+      "installer": "GDS-MIP-Application-15.4.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v15.4.0/GDS-MIP-Application-15.4.0-win-x64-Setup.exe",
+      "sha256": "8142d4f52908913a72f777cd4310c523acb723b7c44c2399b95dab4de52975cd",
+      "notes": "Devices and security join the action engine: Intune device actions, Autopilot import, Defender for Endpoint scan and isolation, risky\r\nusers and OAuth grants, each as an action with its one-item form, CSV template, dry run, results per row, resume, undo where Microsoft\r\nallows it and scheduling. BitLocker recovery keys and LAPS passwords can be shown on screen for the roles the secrets rule allows. This\r\nis release B5 of version 15 (planned as 15.5; numbered 15.4.0 because the parallel releases merge in the order they finish). Database: no\r\nschema change (still **V0024**). Decision L-172 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.4.0",
       "minimumVersion": null
     }
   }
