@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "15.2.0",
-      "installer": "GDS-MIP-Application-15.2.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v15.2.0/GDS-MIP-Application-15.2.0-win-x64-Setup.exe",
-      "sha256": "d794d52c14254d5e5284029ed9fe7c8ce46ee552ec0593241ca39f375afc414a",
-      "notes": "Groups, Teams and channels join the action engine of 15.0.0: one item at a time or from a CSV, with a dry run, results per row, resume\r\nand undo. Database: no schema change (still **V0024**). Decision L-169 in [DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.2.0",
+      "version": "15.2.1",
+      "installer": "GDS-MIP-Application-15.2.1-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v15.2.1/GDS-MIP-Application-15.2.1-win-x64-Setup.exe",
+      "sha256": "a2bfff6a85a8ff5b494a3c5123027e3bf361fec75e77935624c1678c6e8d9919",
+      "notes": "Create Team now pins website tabs, finishing the Team templates of 15.2.0 (channels, tabs and members). Database: no schema change (still\r\n**V0024**). Decision L-170 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.2.1",
       "minimumVersion": null
     }
   }
