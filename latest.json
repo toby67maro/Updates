@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "15.9.0",
-      "installer": "GDS-MIP-Application-15.9.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v15.9.0/GDS-MIP-Application-15.9.0-win-x64-Setup.exe",
-      "sha256": "8e4142c2f432c2d56fd9dbe04964836d8344b1065c1b224e1ee70132fb91f0df",
-      "notes": "15.9.0 adds what 15.7.0 left of the user lifecycle: onboarding templates per role, a Groups column on the users CSV, the OneDrive\r\nhand-over on Offboard User, and automatic removal of guests past their end date. Built unattended (overnight build, the B2 leftover\r\ntask). Database: no schema change (templates and the guest removal setting are app records); Navigation.ini unchanged. Decision L-177\r\nin [DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.9.0",
+      "version": "15.10.0",
+      "installer": "GDS-MIP-Application-15.10.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v15.10.0/GDS-MIP-Application-15.10.0-win-x64-Setup.exe",
+      "sha256": "42a02ae4a30441456e4c1bbaa8590d9a980c507ddbacbc466e4cdf0438722488",
+      "notes": "Distribution lists and mail-enabled security groups on the action engine, through Exchange Online: the group actions of 15.2.0 now reach the groups that Exchange Online owns. Database: no schema change\r\n(still **V0024**). Decision L-178 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.10.0",
       "minimumVersion": null
     }
   }
