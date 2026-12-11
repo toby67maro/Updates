@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "15.8.0",
-      "installer": "GDS-MIP-Application-15.8.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v15.8.0/GDS-MIP-Application-15.8.0-win-x64-Setup.exe",
-      "sha256": "4753318e24b4c099c194d158dfb58002246231a5443cf60cf71c7c35993cf44b",
-      "notes": "15.8.0 finishes the Exchange work of 15.6.0: phishing search and purge, mail flow (transport) rules, lists of quarantined messages, a\r\nmessage trace and the mail flow rules, SPF and DMARC checks, and the Secure Plus Rollout scenario. Built unattended (overnight build,\r\nthe B3 leftover task). Database: no schema change (still **V0025**); Navigation.ini unchanged. Decision L-176 in\r\n[DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.8.0",
+      "version": "15.9.0",
+      "installer": "GDS-MIP-Application-15.9.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v15.9.0/GDS-MIP-Application-15.9.0-win-x64-Setup.exe",
+      "sha256": "8e4142c2f432c2d56fd9dbe04964836d8344b1065c1b224e1ee70132fb91f0df",
+      "notes": "15.9.0 adds what 15.7.0 left of the user lifecycle: onboarding templates per role, a Groups column on the users CSV, the OneDrive\r\nhand-over on Offboard User, and automatic removal of guests past their end date. Built unattended (overnight build, the B2 leftover\r\ntask). Database: no schema change (templates and the guest removal setting are app records); Navigation.ini unchanged. Decision L-177\r\nin [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.9.0",
       "minimumVersion": null
     }
   }
