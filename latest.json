@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "14.2.0",
-      "installer": "GDS-MIP-Application-14.2.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v14.2.0/GDS-MIP-Application-14.2.0-win-x64-Setup.exe",
-      "sha256": "ae7fc2a48d203fbe75f16507838518ca3d503aeb1632fbed23791d2a40a10c39",
-      "notes": "NinjaOne RMM joins the integrations, with a settings page and a NinjaOne workspace, and the Pax8 workspace gains a Licensing section.\r\nToby asked for both on 2026-12-10 and chose to ship them after 14.1.0. Database: no schema change (still **V0024**). Decision L-160 in\r\n[DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v14.2.0",
+      "version": "14.3.0",
+      "installer": "GDS-MIP-Application-14.3.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v14.3.0/GDS-MIP-Application-14.3.0-win-x64-Setup.exe",
+      "sha256": "b1ce940ac6377ec1fb4dcf6098ee1b654ab99b43a0051d9ec3beba56b2beaade",
+      "notes": "Interactive web charts come to GDS MIP Application: every chart type on the plan, charts that filter each other, live updates, a\r\n60-day timeline and what-if sliders, on dashboards you arrange yourself, and a report designer that exports branded PDF and Word.\r\nThis is the chart release of the overnight build Toby asked for on 2026-12-10 (planned as 14.4; versions are taken when a release\r\nmerges). Database: no schema change (still **V0024**). Decision L-161 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v14.3.0",
       "minimumVersion": null
     }
   }
