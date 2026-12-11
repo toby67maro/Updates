@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "14.5.0",
-      "installer": "GDS-MIP-Application-14.5.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v14.5.0/GDS-MIP-Application-14.5.0-win-x64-Setup.exe",
-      "sha256": "85d1454364d09353b82f330d257672c977ad480f5950b6347aca0db4ecb60d5d",
-      "notes": "The visual refresh before version 15: the Windows 11 Fluent frame, your own Theme Style over any theme, motion that follows Windows'\r\nanimation setting, faster pages, and a set of shared parts (KPI tiles with trends, status chips, progress rings, empty states, live field\r\nguidance, a detail side panel, customer tabs and a wizard) that every version 15 page is built from. Toby chose this release on\r\n2026-12-10 (Fluent look, themes, motion, speed, chips and tiles; planned as 14.3, the web chart panels merged first as 14.3.0). Database: no schema\r\nchange (still **V0024**). Decisions L-163 to L-165 in [DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v14.5.0",
+      "version": "14.5.1",
+      "installer": "GDS-MIP-Application-14.5.1-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v14.5.1/GDS-MIP-Application-14.5.1-win-x64-Setup.exe",
+      "sha256": "d4c0489ac9d598472bf252391d62450b486c7bb3e9f41aa07908e9ffb3641824",
+      "notes": "A fix to 14.5.0's New Customer wizard. Database: no schema change (still **V0025**).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v14.5.1",
       "minimumVersion": null
     }
   }
