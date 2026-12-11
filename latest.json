@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "14.5.1",
-      "installer": "GDS-MIP-Application-14.5.1-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v14.5.1/GDS-MIP-Application-14.5.1-win-x64-Setup.exe",
-      "sha256": "d4c0489ac9d598472bf252391d62450b486c7bb3e9f41aa07908e9ffb3641824",
-      "notes": "A fix to 14.5.0's New Customer wizard. Database: no schema change (still **V0025**).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v14.5.1",
+      "version": "14.6.0",
+      "installer": "GDS-MIP-Application-14.6.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v14.6.0/GDS-MIP-Application-14.6.0-win-x64-Setup.exe",
+      "sha256": "0d498cba0c9e6f9db7c83c11459636d198d42fa963343b0b5a65bd7c69c59b6f",
+      "notes": "Every role's permissions now come from Toby's role matrix, card by card, for the layout's workspaces; three roles join (Security\r\nAnalyst, Service Desk, Auditor); and the Mode icon adds Guided or Expert, Screen-Share and Practice. Toby chose these on 2026-12-10\r\n(roles, modes and visibility). Database: no schema change (still **V0024**). Decision L-166 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v14.6.0",
       "minimumVersion": null
     }
   }
