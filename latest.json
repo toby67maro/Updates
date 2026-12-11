@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "15.10.0",
-      "installer": "GDS-MIP-Application-15.10.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v15.10.0/GDS-MIP-Application-15.10.0-win-x64-Setup.exe",
-      "sha256": "42a02ae4a30441456e4c1bbaa8590d9a980c507ddbacbc466e4cdf0438722488",
-      "notes": "Distribution lists and mail-enabled security groups on the action engine, through Exchange Online: the group actions of 15.2.0 now reach the groups that Exchange Online owns. Database: no schema change\r\n(still **V0024**). Decision L-178 in [DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.10.0",
+      "version": "15.11.0",
+      "installer": "GDS-MIP-Application-15.11.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v15.11.0/GDS-MIP-Application-15.11.0-win-x64-Setup.exe",
+      "sha256": "41a6ec530b5588926b90f3b1b50dc5dc1f4260d838475d00e54288c91adcb812",
+      "notes": "Owners of distribution lists and mail-enabled security groups change through Exchange Online: 15.10.0's distribution list actions now change owners too. Database: no schema change\r\n(still **V0024**). Decision L-179 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.11.0",
       "minimumVersion": null
     }
   }
