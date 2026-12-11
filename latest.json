@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.0.0",
-      "installer": "GDS-MIP-Application-16.0.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.0.0/GDS-MIP-Application-16.0.0-win-x64-Setup.exe",
-      "sha256": "2cd71dd96fbc5e40af46a6a4fa1a43fd001e000b78b57ba3228aabc2462021ac",
-      "notes": "Released 2026-12-11 (release candidate). Version 16 opens with the look and feel: every theme in Light and Dark, a Theme Builder for\r\nevery color, customer themes from a logo or website, four menu positions, a View Builder with nested views and pages cached while the\r\napp is idle. It also brings Runbooks Execute Now, charts, and the fixes and requests collected while testing 15.13.0 (this release takes\r\nthe place of 15.14.0). No schema change (app records only, still V0025). Navigation marker 38. Decisions L-182 to L-189.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.0.0",
+      "version": "16.0.1",
+      "installer": "GDS-MIP-Application-16.0.1-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.0.1/GDS-MIP-Application-16.0.1-win-x64-Setup.exe",
+      "sha256": "6c433a87c4375a764bd948712432e0229f292be49ad7796920b8039b0d11f424",
+      "notes": "Released 2026-12-11 (release candidate). A patch: the installer's ProgramData folder and package updates. No schema change (still\r\nV0025). Navigation marker 38 (unchanged).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.0.1",
       "minimumVersion": null
     }
   }
