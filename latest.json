@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "15.12.0",
-      "installer": "GDS-MIP-Application-15.12.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v15.12.0/GDS-MIP-Application-15.12.0-win-x64-Setup.exe",
-      "sha256": "416ebed57aad9eb011ef55f363b2f33888d5bf8e2fcf7cf864588908c7977ef8",
-      "notes": "Released 2026-12-11 (release candidate). Decision L-180. No schema change (still V0024); no navigation change.\r\nOvernight build task B6 (Track B 6/7, \"15.6\" in the version 15 scope).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.12.0",
+      "version": "15.13.0",
+      "installer": "GDS-MIP-Application-15.13.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v15.13.0/GDS-MIP-Application-15.13.0-win-x64-Setup.exe",
+      "sha256": "e5dad0ac3299cf7da028183fc36e9f6b0967c71bfd0bbb1005b9da37cae865fd",
+      "notes": "Released 2026-12-11 (release candidate). The last version 15 release (overnight build task B7): across tenants, customer approval,\r\nPax8 monthly cost, license right-sizing and the Bulk Jobs assistant. No schema change (app records only, still V0024); no navigation\r\nchange. Decision L-181.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.13.0",
       "minimumVersion": null
     }
   }
