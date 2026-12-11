@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "14.1.0",
-      "installer": "GDS-MIP-Application-14.1.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v14.1.0/GDS-MIP-Application-14.1.0-win-x64-Setup.exe",
-      "sha256": "084c535cefc18320ad945a33018917d5731b86d903c71ada6e287dc6f7e7b5af",
-      "notes": "Every credential in the shared database, each customer and settings task in one place, and a Deploy M365 Tenant workspace that orders\r\na new customer tenant through Pax8. Toby chose all three on 2026-12-10 and asked for them in one release. Database: no schema change\r\n(still **V0024**). Decisions L-156 to L-159 in [DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v14.1.0",
+      "version": "14.2.0",
+      "installer": "GDS-MIP-Application-14.2.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v14.2.0/GDS-MIP-Application-14.2.0-win-x64-Setup.exe",
+      "sha256": "ae7fc2a48d203fbe75f16507838518ca3d503aeb1632fbed23791d2a40a10c39",
+      "notes": "NinjaOne RMM joins the integrations, with a settings page and a NinjaOne workspace, and the Pax8 workspace gains a Licensing section.\r\nToby asked for both on 2026-12-10 and chose to ship them after 14.1.0. Database: no schema change (still **V0024**). Decision L-160 in\r\n[DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v14.2.0",
       "minimumVersion": null
     }
   }
