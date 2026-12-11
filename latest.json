@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "14.3.0",
-      "installer": "GDS-MIP-Application-14.3.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v14.3.0/GDS-MIP-Application-14.3.0-win-x64-Setup.exe",
-      "sha256": "b1ce940ac6377ec1fb4dcf6098ee1b654ab99b43a0051d9ec3beba56b2beaade",
-      "notes": "Interactive web charts come to GDS MIP Application: every chart type on the plan, charts that filter each other, live updates, a\r\n60-day timeline and what-if sliders, on dashboards you arrange yourself, and a report designer that exports branded PDF and Word.\r\nThis is the chart release of the overnight build Toby asked for on 2026-12-10 (planned as 14.4; versions are taken when a release\r\nmerges). Database: no schema change (still **V0024**). Decision L-161 in [DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v14.3.0",
+      "version": "14.4.0",
+      "installer": "GDS-MIP-Application-14.4.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v14.4.0/GDS-MIP-Application-14.4.0-win-x64-Setup.exe",
+      "sha256": "c008a8828ba24ff8052847c3a8e498b0a06698371039f8d648f6adb8d0317580",
+      "notes": "Pictures and evidence files: runbooks and Knowledge Base entries take pictures by paste or drag and drop, and GRC attestations and\r\naudits take any file as evidence, with a SHA-256 checksum so a changed file shows. Toby picked these on 2026-12-10 (the pictures part of\r\n\"Pictures, evidence files and database care\" in the version 15 scope; Track C of the overnight build). Database: schema **V0025**.\r\nDecision L-162 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v14.4.0",
       "minimumVersion": null
     }
   }
