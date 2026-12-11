@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "15.0.0",
-      "installer": "GDS-MIP-Application-15.0.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v15.0.0/GDS-MIP-Application-15.0.0-win-x64-Setup.exe",
-      "sha256": "bd3f8b9cd1ffc29599166f09645f32cfe8f62a582845176e6d664aca3d90c144",
-      "notes": "Version 15 begins. 15.0.0 adds the action engine that every version 15 action runs on, user and license management, bulk jobs from a\r\nCSV, users export and recovery (including the on-premises script for after ransomware), and the 30-minute change window. Toby\r\napproved the version 15 scope on 2026-12-10 and asked for it to be built unattended. Database: no schema change (still **V0024**).\r\nDecision L-167 in [DECISIONS.md](../DECISIONS.md); scope: *GDS MIP: User, Licence, Mailbox and Recovery Scope*.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.0.0",
+      "version": "15.1.0",
+      "installer": "GDS-MIP-Application-15.1.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v15.1.0/GDS-MIP-Application-15.1.0-win-x64-Setup.exe",
+      "sha256": "0eb6fa382a2252bb567edc74987f97a432aa466e6514106f91ae3cf5288bf52b",
+      "notes": "Screen-Share Mode now hides exactly what the role matrix marks, reviewed row by row, instead of going by page and card names. This\r\nfinishes the leftover of 14.6.0 (roles, modes and visibility). Database: no schema change (still **V0024**). Decision L-168 in\r\n[DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.1.0",
       "minimumVersion": null
     }
   }
