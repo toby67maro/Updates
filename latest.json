@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "15.6.0",
-      "installer": "GDS-MIP-Application-15.6.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v15.6.0/GDS-MIP-Application-15.6.0-win-x64-Setup.exe",
-      "sha256": "861a0fe9448186095a1aaece454ba2642382b816d0df76c49cb90c591c672005",
-      "notes": "15.6.0 adds Exchange to the action engine: mailbox settings, forwarding, aliases, mailbox permissions, shared, room and equipment\r\nmailboxes, blocked senders, quarantine release, and custom domains with DKIM. The users CSV now applies its mailbox columns. Built\r\nunattended from the version 15 scope (planned as \"15.3 Exchange\"; versions are taken when a release merges). Database: no schema change\r\n(still **V0024**); Navigation.ini unchanged (v36). Decision L-174 in [DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.6.0",
+      "version": "15.7.0",
+      "installer": "GDS-MIP-Application-15.7.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v15.7.0/GDS-MIP-Application-15.7.0-win-x64-Setup.exe",
+      "sha256": "78a77ff40ad71d93c24f50e8f6e67fb1160566d45cb2c94ba80f25348e3b9a2b",
+      "notes": "15.7.0 adds user lifecycle work to the action engine: offboarding a leaver, responding to a compromised account, resetting MFA, a\r\nTemporary Access Pass, guests with an end date, a stale account list and an admin role list, and four scenarios (New Employee, Leaver,\r\nCompromised Account, License True-Up). Built unattended from the version 15 scope (planned as \"15.2 lifecycle\"; versions are taken when a\r\nrelease merges). Database: no schema change (still **V0024**); Navigation.ini unchanged. Decision L-175 in [DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.7.0",
       "minimumVersion": null
     }
   }
