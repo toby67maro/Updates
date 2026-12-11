@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "15.7.0",
-      "installer": "GDS-MIP-Application-15.7.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v15.7.0/GDS-MIP-Application-15.7.0-win-x64-Setup.exe",
-      "sha256": "78a77ff40ad71d93c24f50e8f6e67fb1160566d45cb2c94ba80f25348e3b9a2b",
-      "notes": "15.7.0 adds user lifecycle work to the action engine: offboarding a leaver, responding to a compromised account, resetting MFA, a\r\nTemporary Access Pass, guests with an end date, a stale account list and an admin role list, and four scenarios (New Employee, Leaver,\r\nCompromised Account, License True-Up). Built unattended from the version 15 scope (planned as \"15.2 lifecycle\"; versions are taken when a\r\nrelease merges). Database: no schema change (still **V0024**); Navigation.ini unchanged. Decision L-175 in [DECISIONS.md](../DECISIONS.md).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.7.0",
+      "version": "15.8.0",
+      "installer": "GDS-MIP-Application-15.8.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v15.8.0/GDS-MIP-Application-15.8.0-win-x64-Setup.exe",
+      "sha256": "4753318e24b4c099c194d158dfb58002246231a5443cf60cf71c7c35993cf44b",
+      "notes": "15.8.0 finishes the Exchange work of 15.6.0: phishing search and purge, mail flow (transport) rules, lists of quarantined messages, a\r\nmessage trace and the mail flow rules, SPF and DMARC checks, and the Secure Plus Rollout scenario. Built unattended (overnight build,\r\nthe B3 leftover task). Database: no schema change (still **V0025**); Navigation.ini unchanged. Decision L-176 in\r\n[DECISIONS.md](../DECISIONS.md).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v15.8.0",
       "minimumVersion": null
     }
   }
