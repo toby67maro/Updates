@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.0.1",
-      "installer": "GDS-MIP-Application-16.0.1-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.0.1/GDS-MIP-Application-16.0.1-win-x64-Setup.exe",
-      "sha256": "6c433a87c4375a764bd948712432e0229f292be49ad7796920b8039b0d11f424",
-      "notes": "Released 2026-12-11 (release candidate). A patch: the installer's ProgramData folder and package updates. No schema change (still\r\nV0025). Navigation marker 38 (unchanged).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.0.1",
+      "version": "16.1.0",
+      "installer": "GDS-MIP-Application-16.1.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.1.0/GDS-MIP-Application-16.1.0-win-x64-Setup.exe",
+      "sha256": "17951881c1cef24ab7f96e6bc5e61042835a60e7fa741f40ee92f881de7e6638",
+      "notes": "Released 2026-12-11 (release candidate). ConnectWise ticket work in the ConnectWise workspace: update and close tickets, add notes and\r\ntime, attach scan, drift and report exports, and open a ticket from a finding. Settings › Integrations › ConnectWise creates customer\r\nprofiles from several ConnectWise companies in one run. No schema change (app records only, still V0025). Navigation marker 38 (the\r\nmenu definition is unchanged). Decisions L-190 to L-193.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.1.0",
       "minimumVersion": null
     }
   }
