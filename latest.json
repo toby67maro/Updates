@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.11.0",
-      "installer": "GDS-MIP-Application-16.11.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.11.0/GDS-MIP-Application-16.11.0-win-x64-Setup.exe",
-      "sha256": "bcf4bf1b8fb887bb1c197f7db6e22a8f643a08f60e61c178c27282d21ea8eef4",
-      "notes": "Released 2026-12-12 (release candidate). Data the scan already read, shown at last. No schema change (still V0025). Navigation marker 42\r\n(unchanged). Decision L-221.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.11.0",
+      "version": "16.12.0",
+      "installer": "GDS-MIP-Application-16.12.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.12.0/GDS-MIP-Application-16.12.0-win-x64-Setup.exe",
+      "sha256": "e32bb0815b38f43e41ec90100739c689f139e39936b3389602f48a1338c3d3dd",
+      "notes": "Released 2026-12-12 (release candidate). Compare Customers tells Microsoft's defaults from your customers' changes. No schema change\r\n(still V0025). Navigation marker 42 (unchanged). Decision L-222.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.12.0",
       "minimumVersion": null
     }
   }
