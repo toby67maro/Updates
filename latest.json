@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.19.0",
-      "installer": "GDS-MIP-Application-16.19.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.19.0/GDS-MIP-Application-16.19.0-win-x64-Setup.exe",
-      "sha256": "7dd0846866702328a73d5dee360fba519d10a8bde01a2bbfebf5072712e50c12",
-      "notes": "Released 2026-12-12 (release candidate). Dynamic groups and the Microsoft 365 group settings on Groups. No schema change (still V0025).\r\nNavigation marker 42 (unchanged). Decision L-229.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.19.0",
+      "version": "16.19.1",
+      "installer": "GDS-MIP-Application-16.19.1-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.19.1/GDS-MIP-Application-16.19.1-win-x64-Setup.exe",
+      "sha256": "be62026b86e2e2c312bfb66304d7235fc4a23ba00fdc28dd0fa254ec474f12d4",
+      "notes": "Released 2026-12-12 (release candidate). Fixes from a review of the changes in 16.12.1 to 16.19.0. No schema change (still V0025).\r\nNavigation marker 42 (unchanged).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.19.1",
       "minimumVersion": null
     }
   }
