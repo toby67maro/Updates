@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.18.0",
-      "installer": "GDS-MIP-Application-16.18.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.18.0/GDS-MIP-Application-16.18.0-win-x64-Setup.exe",
-      "sha256": "3f39ca11d405a26397f75565c6e9ef0fe4ded1cc5cb01b0fd45a728691ad5e8a",
-      "notes": "Released 2026-12-12 (release candidate). The app management policy on Applications, and retention labels on Purview. No schema change\r\n(still V0025). Navigation marker 42 (unchanged). Decision L-228.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.18.0",
+      "version": "16.19.0",
+      "installer": "GDS-MIP-Application-16.19.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.19.0/GDS-MIP-Application-16.19.0-win-x64-Setup.exe",
+      "sha256": "7dd0846866702328a73d5dee360fba519d10a8bde01a2bbfebf5072712e50c12",
+      "notes": "Released 2026-12-12 (release candidate). Dynamic groups and the Microsoft 365 group settings on Groups. No schema change (still V0025).\r\nNavigation marker 42 (unchanged). Decision L-229.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.19.0",
       "minimumVersion": null
     }
   }
