@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.17.0",
-      "installer": "GDS-MIP-Application-16.17.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.17.0/GDS-MIP-Application-16.17.0-win-x64-Setup.exe",
-      "sha256": "0f51f430c43358776a4ac15c79632c466236804658c77559e3105bd8bd9615ab",
-      "notes": "Released 2026-12-12 (release candidate). Global Administrator's PIM role settings on Identity & Access, and Entra ID device settings on\r\nDevices. No schema change (still V0025). Navigation marker 42 (unchanged). Decision L-227.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.17.0",
+      "version": "16.18.0",
+      "installer": "GDS-MIP-Application-16.18.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.18.0/GDS-MIP-Application-16.18.0-win-x64-Setup.exe",
+      "sha256": "3f39ca11d405a26397f75565c6e9ef0fe4ded1cc5cb01b0fd45a728691ad5e8a",
+      "notes": "Released 2026-12-12 (release candidate). The app management policy on Applications, and retention labels on Purview. No schema change\r\n(still V0025). Navigation marker 42 (unchanged). Decision L-228.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.18.0",
       "minimumVersion": null
     }
   }
