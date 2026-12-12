@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.1.0",
-      "installer": "GDS-MIP-Application-16.1.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.1.0/GDS-MIP-Application-16.1.0-win-x64-Setup.exe",
-      "sha256": "17951881c1cef24ab7f96e6bc5e61042835a60e7fa741f40ee92f881de7e6638",
-      "notes": "Released 2026-12-11 (release candidate). ConnectWise ticket work in the ConnectWise workspace: update and close tickets, add notes and\r\ntime, attach scan, drift and report exports, and open a ticket from a finding. Settings › Integrations › ConnectWise creates customer\r\nprofiles from several ConnectWise companies in one run. No schema change (app records only, still V0025). Navigation marker 38 (the\r\nmenu definition is unchanged). Decisions L-190 to L-193.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.1.0",
+      "version": "16.2.0",
+      "installer": "GDS-MIP-Application-16.2.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.2.0/GDS-MIP-Application-16.2.0-win-x64-Setup.exe",
+      "sha256": "56e38f9d5a60852f5751b9e781a9531f843dc5cf35cf3e74886744ae65616481",
+      "notes": "Released 2026-12-12 (release candidate). NinjaOne and Pax8: the NinjaOne workspace gets a Health section (patches, antivirus, device\r\nhealth and backup), and the Pax8 workspace onboards many new companies from one CSV file with their monthly cost, saves order templates\r\nand exports its company list. No schema change (app records only, still V0025). Navigation marker 40. Decisions L-194 to L-198.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.2.0",
       "minimumVersion": null
     }
   }
