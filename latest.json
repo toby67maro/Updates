@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.3.0",
-      "installer": "GDS-MIP-Application-16.3.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.3.0/GDS-MIP-Application-16.3.0-win-x64-Setup.exe",
-      "sha256": "8be8e63d3f4ceb99de5d89ea66e5991ed3ff654575d3e5cb546924400f0c96f0",
-      "notes": "Released 2026-12-12 (release candidate). Version 16.3 widens what a scan reads: where successful sign-ins come from, Defender for\r\nEndpoint device exposure and vulnerabilities in every Microsoft cloud, the Microsoft365DSC resources no scan read (SharePoint, Azure,\r\nPower Platform, Azure DevOps and an opt-in part for per-item resources), more Quick Change settings, and a fairer Compare Customers.\r\nEvery new read is read only. No schema change (app records and tenant datasets only, still V0025). Navigation marker 40 (unchanged). Decisions\r\nL-199 to L-204.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.3.0",
+      "version": "16.4.0",
+      "installer": "GDS-MIP-Application-16.4.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.4.0/GDS-MIP-Application-16.4.0-win-x64-Setup.exe",
+      "sha256": "52913ecd66cd86f160a5341afc3ffc35d23199b64465cca62396b0fed662b554",
+      "notes": "Released 2026-12-12 (release candidate). Scenarios you build yourself, break-glass accounts marked in one click and written into the\r\ntenant's emergency access group, the Conditional Access group standard (option C) rebuilt on 16.0.0, and an optional Windows sign-in\r\n(WAM). No schema change (app records only, still V0025). Navigation marker 42. Decisions L-98 and L-99 (recorded now), L-205 to L-208.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.4.0",
       "minimumVersion": null
     }
   }
