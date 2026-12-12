@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.12.1",
-      "installer": "GDS-MIP-Application-16.12.1-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.12.1/GDS-MIP-Application-16.12.1-win-x64-Setup.exe",
-      "sha256": "db3645ec2c647132f7a958a8153feceef7599313f383a8d7ff9ebc84ce251dbc",
-      "notes": "Released 2026-12-12 (release candidate). Fixes on Baselines › Tenant Configuration Baseline. No schema change (still V0025). Navigation\r\nmarker 42 (unchanged).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.12.1",
+      "version": "16.13.0",
+      "installer": "GDS-MIP-Application-16.13.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.13.0/GDS-MIP-Application-16.13.0-win-x64-Setup.exe",
+      "sha256": "32236988a17f969f2f3f2509cb7f4fe342642ad3730dec13c4ccd5a6dc0de445",
+      "notes": "Released 2026-12-12 (release candidate). Deleted users and groups. No schema change (still V0025). Navigation marker 42 (unchanged).\r\nDecision L-223.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.13.0",
       "minimumVersion": null
     }
   }
