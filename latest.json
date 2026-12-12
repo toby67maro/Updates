@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.5.1",
-      "installer": "GDS-MIP-Application-16.5.1-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.5.1/GDS-MIP-Application-16.5.1-win-x64-Setup.exe",
-      "sha256": "e87bfc234399809d92c4e0db4dca6794409e4d2acedf9d62ad3487886bbf28b1",
-      "notes": "Released 2026-12-12 (release candidate). A patch from testing 16.5.0: applying a baseline built from one customer to another. No schema\r\nchange (still V0025). Navigation marker 42 (unchanged).",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.5.1",
+      "version": "16.6.0",
+      "installer": "GDS-MIP-Application-16.6.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.6.0/GDS-MIP-Application-16.6.0-win-x64-Setup.exe",
+      "sha256": "168afc0472572db5b8ffd658ced0928e05297bdbbb7e51eda277bc71a2697787",
+      "notes": "Released 2026-12-12 (release candidate). The unbuilt pages: every application workspace is built, so this release fills the Portals\r\nworkspace's Microsoft portal pages with the customer's data. No schema change (still V0025). Navigation marker 42 (unchanged).\r\nDecision L-216.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.6.0",
       "minimumVersion": null
     }
   }
