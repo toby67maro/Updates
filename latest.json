@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.5.0",
-      "installer": "GDS-MIP-Application-16.5.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.5.0/GDS-MIP-Application-16.5.0-win-x64-Setup.exe",
-      "sha256": "aeae30fe8299b5b20d751146361e37bc5899bcb89af90000a7046f1a87b53579",
-      "notes": "Released 2026-12-12 (release candidate). 16.5.0 finishes the look and feel that 16.0.0 started: a theme now carries its density, a\r\nshade for each blade and its own color-blind safe chart colors, and the Theme Builder checks text on every surface. Numbers, blades,\r\ncharts and tables move briefly when their data changes, and Knowledge Base articles can hold pictures. No schema change (app records\r\nonly, still V0025). Navigation marker 42 (unchanged). Decisions L-211 to L-215.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.5.0",
+      "version": "16.5.1",
+      "installer": "GDS-MIP-Application-16.5.1-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.5.1/GDS-MIP-Application-16.5.1-win-x64-Setup.exe",
+      "sha256": "e87bfc234399809d92c4e0db4dca6794409e4d2acedf9d62ad3487886bbf28b1",
+      "notes": "Released 2026-12-12 (release candidate). A patch from testing 16.5.0: applying a baseline built from one customer to another. No schema\r\nchange (still V0025). Navigation marker 42 (unchanged).",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.5.1",
       "minimumVersion": null
     }
   }
