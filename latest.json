@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.13.0",
-      "installer": "GDS-MIP-Application-16.13.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.13.0/GDS-MIP-Application-16.13.0-win-x64-Setup.exe",
-      "sha256": "32236988a17f969f2f3f2509cb7f4fe342642ad3730dec13c4ccd5a6dc0de445",
-      "notes": "Released 2026-12-12 (release candidate). Deleted users and groups. No schema change (still V0025). Navigation marker 42 (unchanged).\r\nDecision L-223.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.13.0",
+      "version": "16.14.0",
+      "installer": "GDS-MIP-Application-16.14.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.14.0/GDS-MIP-Application-16.14.0-win-x64-Setup.exe",
+      "sha256": "18806c52fe5bc1f7787eaf11b4979811a509ae5afdb54de8403de44183ee5d2a",
+      "notes": "Released 2026-12-12 (release candidate). Conditional launch on Overview › Intune. No schema change (still V0025). Navigation marker 42\r\n(unchanged). Decision L-224.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.14.0",
       "minimumVersion": null
     }
   }
