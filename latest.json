@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.4.0",
-      "installer": "GDS-MIP-Application-16.4.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.4.0/GDS-MIP-Application-16.4.0-win-x64-Setup.exe",
-      "sha256": "52913ecd66cd86f160a5341afc3ffc35d23199b64465cca62396b0fed662b554",
-      "notes": "Released 2026-12-12 (release candidate). Scenarios you build yourself, break-glass accounts marked in one click and written into the\r\ntenant's emergency access group, the Conditional Access group standard (option C) rebuilt on 16.0.0, and an optional Windows sign-in\r\n(WAM). No schema change (app records only, still V0025). Navigation marker 42. Decisions L-98 and L-99 (recorded now), L-205 to L-208.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.4.0",
+      "version": "16.5.0",
+      "installer": "GDS-MIP-Application-16.5.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.5.0/GDS-MIP-Application-16.5.0-win-x64-Setup.exe",
+      "sha256": "aeae30fe8299b5b20d751146361e37bc5899bcb89af90000a7046f1a87b53579",
+      "notes": "Released 2026-12-12 (release candidate). 16.5.0 finishes the look and feel that 16.0.0 started: a theme now carries its density, a\r\nshade for each blade and its own color-blind safe chart colors, and the Theme Builder checks text on every surface. Numbers, blades,\r\ncharts and tables move briefly when their data changes, and Knowledge Base articles can hold pictures. No schema change (app records\r\nonly, still V0025). Navigation marker 42 (unchanged). Decisions L-211 to L-215.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.5.0",
       "minimumVersion": null
     }
   }
