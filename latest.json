@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.8.0",
-      "installer": "GDS-MIP-Application-16.8.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.8.0/GDS-MIP-Application-16.8.0-win-x64-Setup.exe",
-      "sha256": "c68f3a31af48063916d4f0def12c085b87dbdff24fa6425c04ee56d142dc23a2",
-      "notes": "Released 2026-12-12 (release candidate). Defender onboarding on Intune, and tools for the portal pages' collected data. No schema change\r\n(still V0025). Navigation marker 42 (unchanged). Decision L-218.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.8.0",
+      "version": "16.9.0",
+      "installer": "GDS-MIP-Application-16.9.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.9.0/GDS-MIP-Application-16.9.0-win-x64-Setup.exe",
+      "sha256": "32d53d7ccd0d0fea6b204fd605d620671d0b9077e96a035350db489e0200cc3a",
+      "notes": "Released 2026-12-12 (release candidate). Collected data on 61 more portal pages. No schema change (still V0025). Navigation marker 42\r\n(unchanged). Decision L-219.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.9.0",
       "minimumVersion": null
     }
   }
