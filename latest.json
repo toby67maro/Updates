@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.2.0",
-      "installer": "GDS-MIP-Application-16.2.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.2.0/GDS-MIP-Application-16.2.0-win-x64-Setup.exe",
-      "sha256": "56e38f9d5a60852f5751b9e781a9531f843dc5cf35cf3e74886744ae65616481",
-      "notes": "Released 2026-12-12 (release candidate). NinjaOne and Pax8: the NinjaOne workspace gets a Health section (patches, antivirus, device\r\nhealth and backup), and the Pax8 workspace onboards many new companies from one CSV file with their monthly cost, saves order templates\r\nand exports its company list. No schema change (app records only, still V0025). Navigation marker 40. Decisions L-194 to L-198.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.2.0",
+      "version": "16.3.0",
+      "installer": "GDS-MIP-Application-16.3.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.3.0/GDS-MIP-Application-16.3.0-win-x64-Setup.exe",
+      "sha256": "8be8e63d3f4ceb99de5d89ea66e5991ed3ff654575d3e5cb546924400f0c96f0",
+      "notes": "Released 2026-12-12 (release candidate). Version 16.3 widens what a scan reads: where successful sign-ins come from, Defender for\r\nEndpoint device exposure and vulnerabilities in every Microsoft cloud, the Microsoft365DSC resources no scan read (SharePoint, Azure,\r\nPower Platform, Azure DevOps and an opt-in part for per-item resources), more Quick Change settings, and a fairer Compare Customers.\r\nEvery new read is read only. No schema change (app records and tenant datasets only, still V0025). Navigation marker 40 (unchanged). Decisions\r\nL-199 to L-204.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.3.0",
       "minimumVersion": null
     }
   }
