@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.16.0",
-      "installer": "GDS-MIP-Application-16.16.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.16.0/GDS-MIP-Application-16.16.0-win-x64-Setup.exe",
-      "sha256": "1dfa30bc7800c51ba13f46847ef6c1d4b857e0e9995ad3c54a4ccc46c963f511",
-      "notes": "Released 2026-12-12 (release candidate). Tenant status on Overview › Intune. No schema change (still V0025). Navigation marker 42\r\n(unchanged). Decision L-226.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.16.0",
+      "version": "16.17.0",
+      "installer": "GDS-MIP-Application-16.17.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.17.0/GDS-MIP-Application-16.17.0-win-x64-Setup.exe",
+      "sha256": "0f51f430c43358776a4ac15c79632c466236804658c77559e3105bd8bd9615ab",
+      "notes": "Released 2026-12-12 (release candidate). Global Administrator's PIM role settings on Identity & Access, and Entra ID device settings on\r\nDevices. No schema change (still V0025). Navigation marker 42 (unchanged). Decision L-227.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.17.0",
       "minimumVersion": null
     }
   }
