@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.28.0",
-      "installer": "GDS-MIP-Application-16.28.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.28.0/GDS-MIP-Application-16.28.0-win-x64-Setup.exe",
-      "sha256": "bd9c17dee80d38df9f213bb0137931d381b482dafb48e26f14f2ac513fc814ca",
-      "notes": "Release date: 2026-12-12. No schema change (still V0025); Navigation marker 42 (unchanged). Decision L-238.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.28.0",
+      "version": "17.0.0",
+      "installer": "GDS-MIP-Application-17.0.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v17.0.0/GDS-MIP-Application-17.0.0-win-x64-Setup.exe",
+      "sha256": "809c51d0f0a82c8cf6c1ada3ed086f865192c57592d2f4f1f4e91a9778520974",
+      "notes": "Release date: 2026-12-13. No schema change (still V0025); Navigation marker 42 (unchanged). Decision L-239.\r\n\r\nVersion 17 starts the portal pages that need an API other than Microsoft Graph. This first release reads one: the Fabric admin API.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v17.0.0",
       "minimumVersion": null
     }
   }
