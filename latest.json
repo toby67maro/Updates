@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "16.26.0",
-      "installer": "GDS-MIP-Application-16.26.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v16.26.0/GDS-MIP-Application-16.26.0-win-x64-Setup.exe",
-      "sha256": "33790ffd8a2bdd9e611ebcd6ca3415898104c61dca90577c230e628020391549",
-      "notes": "Release date: 2026-12-12. No schema change (still V0025); Navigation marker 42 (unchanged). Decision L-236.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.26.0",
+      "version": "16.27.0",
+      "installer": "GDS-MIP-Application-16.27.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v16.27.0/GDS-MIP-Application-16.27.0-win-x64-Setup.exe",
+      "sha256": "fd99900051fc623b266383847af24521ee33ccca4a86b8eeaab7f3e634b03d7b",
+      "notes": "Release date: 2026-12-12. No schema change (still V0025); Navigation marker 42 (unchanged). Decision L-237.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v16.27.0",
       "minimumVersion": null
     }
   }
