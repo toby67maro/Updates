@@ -2,13 +2,18 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "17.9.1",
-      "installer": "GDS-MIP-Application-17.9.1-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v17.9.1/GDS-MIP-Application-17.9.1-win-x64-Setup.exe",
-      "sha256": "a3ac53ca1d4cbd33e16a7b4a4ed2243cdb67cd828950187c0b2cbbebe224b96c",
-      "notes": "Release date: 2026-12-16. No schema change (still V0025); Navigation marker 42 (unchanged). Decision L-249.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v17.9.1",
-      "minimumVersion": null
+      "version": "18.0.0",
+      "installer": "GDS-MIP-Application-18.0.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v18.0.0/GDS-MIP-Application-18.0.0-win-x64-Setup.exe",
+      "sha256": "7f9662501d3ef4b93a864000b4a44a17526b150b93d3273e8f38685e39f5963a",
+      "notes": "Release date: 2026-12-16. No schema change (still V0025); Navigation marker 42 (unchanged). Decisions L-250 to L-256.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v18.0.0",
+      "minimumVersion": null,
+      "msix": {
+        "installer": "GDS-MIP-Application-18.0.0-win-x64-Unsigned.msix",
+        "url": "https://github.com/toby67maro/Updates/releases/download/v18.0.0/GDS-MIP-Application-18.0.0-win-x64-Unsigned.msix",
+        "sha256": "bb23b0c7a02563093a665a8eb5a40412bb96e3a1adee07359de790ff460a262a"
+      }
     }
   }
 }
