@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "18.6.0",
-      "installer": "GDS-MIP-Application-18.6.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v18.6.0/GDS-MIP-Application-18.6.0-win-x64-Setup.exe",
-      "sha256": "dfd0aca8724ee3a4bf45eab28368f858195d082b334de31d20f8ec052023d99f",
-      "notes": "Release date: 2026-12-17. No schema change (still V0025); Navigation marker 43. Decisions L-263 to L-265. Fixes from Toby's testing\r\nof 18.4.0.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v18.6.0",
+      "version": "19.0.0",
+      "installer": "GDS-MIP-Application-19.0.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v19.0.0/GDS-MIP-Application-19.0.0-win-x64-Setup.exe",
+      "sha256": "8ece48cc60957a81b1cdf864896316c099db968d85c2af506f26b0646163b34e",
+      "notes": "Release date: 2026-12-17. No schema change (still V0025); Navigation marker 43. Decision L-266. Toby asked for graphs on every page,\r\ndrill-down into every graph (several levels, with a way back up), redirects to other pages, more interactive visuals and the graphs in\r\nevery page export.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v19.0.0",
       "minimumVersion": null,
       "msix": {
-        "installer": "GDS-MIP-Application-18.6.0-win-x64-Unsigned.msix",
-        "url": "https://github.com/toby67maro/Updates/releases/download/v18.6.0/GDS-MIP-Application-18.6.0-win-x64-Unsigned.msix",
-        "sha256": "39c1ea8a56d1d726fb1cd0068dc03a201487336e1ada31747e64acaad0e83200"
+        "installer": "GDS-MIP-Application-19.0.0-win-x64-Unsigned.msix",
+        "url": "https://github.com/toby67maro/Updates/releases/download/v19.0.0/GDS-MIP-Application-19.0.0-win-x64-Unsigned.msix",
+        "sha256": "70a6957545772d95e85c1f554861b9a1d4f42f94d4316ae8c39ba728bfff896e"
       }
     }
   }
