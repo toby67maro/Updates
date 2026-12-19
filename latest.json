@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "19.1.0",
-      "installer": "GDS-MIP-Application-19.1.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v19.1.0/GDS-MIP-Application-19.1.0-win-x64-Setup.exe",
-      "sha256": "2bbe9b3442b72b1f849e74e32d28b011380ae9ecd185181d8d914a7e356d215d",
-      "notes": "Release date: 2026-12-18. No schema change (still V0025); Navigation marker 44 (Layout Builder added). Decisions L-267 to L-271. Toby\r\nasked for a Microsoft-service-oriented menu and other layouts that reuse modules and cards, a Solutions filter that hides what is not\r\nabout the ticked solutions, permissions for every workspace, page, module and card (and for one person), and the place to put a mailbox\r\non litigation hold and similar; he approved the new admin actions that change customer tenants.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v19.1.0",
+      "version": "19.2.0",
+      "installer": "GDS-MIP-Application-19.2.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v19.2.0/GDS-MIP-Application-19.2.0-win-x64-Setup.exe",
+      "sha256": "b06d101b4a2c2cb66adc9a75bb4c6517eb739f8f4d513efc4afec5b34c2cca8e",
+      "notes": "Release date: 2026-12-18. No schema change (still V0025); Navigation marker 44. Decisions L-272 and L-273. Toby asked that the portal\r\npages work like Microsoft's admin portals: on the users page, create, delete and rename users; on the groups page, create groups; and\r\nso on for every portal. He chose option 1 for 19.2.0: connect the portal pages to the tenant actions the application already has, with a\r\nlist of what each page can and cannot do yet. Doing everything every portal can do (option 2) is the roadmap after this.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v19.2.0",
       "minimumVersion": null,
       "msix": {
-        "installer": "GDS-MIP-Application-19.1.0-win-x64-Unsigned.msix",
-        "url": "https://github.com/toby67maro/Updates/releases/download/v19.1.0/GDS-MIP-Application-19.1.0-win-x64-Unsigned.msix",
-        "sha256": "3adf695853e895a82d81ccadce40e12e8e28f54f78d182c7d59194aa443c378f"
+        "installer": "GDS-MIP-Application-19.2.0-win-x64-Unsigned.msix",
+        "url": "https://github.com/toby67maro/Updates/releases/download/v19.2.0/GDS-MIP-Application-19.2.0-win-x64-Unsigned.msix",
+        "sha256": "b47e2cece2daf5a3c3664709e2497c15757de574e290f9b75aac537c74cf8c1e"
       }
     }
   }
