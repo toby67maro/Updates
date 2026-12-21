@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "19.3.0",
-      "installer": "GDS-MIP-Application-19.3.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v19.3.0/GDS-MIP-Application-19.3.0-win-x64-Setup.exe",
-      "sha256": "940132464e88851ce7cc501613943896d790f06cf1db270691186100ff73b8b3",
-      "notes": "Release date: 2026-12-19. No schema change (still V0025); Navigation marker 44. Decision L-274. After 19.2.0 connected the portal pages\r\nto the existing actions, Toby chose to make the pages do everything Microsoft's do (option 2 of L-272), starting with the Microsoft 365\r\nadmin center and Entra admin center. Intune, Exchange, Defender, Purview, Teams and SharePoint follow.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v19.3.0",
+      "version": "19.4.0",
+      "installer": "GDS-MIP-Application-19.4.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v19.4.0/GDS-MIP-Application-19.4.0-win-x64-Setup.exe",
+      "sha256": "9b2c71de6145fb7b2554c1c7df4b5d9c4c462acf5be5ff625498ddc1e2ef0c8b",
+      "notes": "Release date: 2026-12-21. No schema change (still V0025); Navigation marker 44. Decision L-275. 19.3.0 left two Entra actions in\r\nMicrosoft's portal because the GDS MIP Agent didn't have their permissions. Toby chose to add both permissions, in a release of its own,\r\nwith the guards below.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v19.4.0",
       "minimumVersion": null,
       "msix": {
-        "installer": "GDS-MIP-Application-19.3.0-win-x64-Unsigned.msix",
-        "url": "https://github.com/toby67maro/Updates/releases/download/v19.3.0/GDS-MIP-Application-19.3.0-win-x64-Unsigned.msix",
-        "sha256": "bf8916447481045316aebedab9718720ce6451943c90170b324d9bbb53711be6"
+        "installer": "GDS-MIP-Application-19.4.0-win-x64-Unsigned.msix",
+        "url": "https://github.com/toby67maro/Updates/releases/download/v19.4.0/GDS-MIP-Application-19.4.0-win-x64-Unsigned.msix",
+        "sha256": "a97b99cb19d6117d694d939d52031108baec547517789ecb6ae4fc894d8e0daa"
       }
     }
   }
