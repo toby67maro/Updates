@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "19.4.0",
-      "installer": "GDS-MIP-Application-19.4.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v19.4.0/GDS-MIP-Application-19.4.0-win-x64-Setup.exe",
-      "sha256": "9b2c71de6145fb7b2554c1c7df4b5d9c4c462acf5be5ff625498ddc1e2ef0c8b",
-      "notes": "Release date: 2026-12-21. No schema change (still V0025); Navigation marker 44. Decision L-275. 19.3.0 left two Entra actions in\r\nMicrosoft's portal because the GDS MIP Agent didn't have their permissions. Toby chose to add both permissions, in a release of its own,\r\nwith the guards below.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v19.4.0",
+      "version": "19.5.0",
+      "installer": "GDS-MIP-Application-19.5.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v19.5.0/GDS-MIP-Application-19.5.0-win-x64-Setup.exe",
+      "sha256": "4a31f859b6a3c2cfd62e5fc3e26b765eaf3269e577eff7636c6b54e2f81321cb",
+      "notes": "Release date: 2026-12-21. No schema change (still V0025); Navigation marker 44. Decision L-276. The first portal of the one-portal-per-release\r\nplan: the Intune pages now take the device and Autopilot actions that docs/layout/PORTAL_ACTIONS.md listed as not in the application yet.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v19.5.0",
       "minimumVersion": null,
       "msix": {
-        "installer": "GDS-MIP-Application-19.4.0-win-x64-Unsigned.msix",
-        "url": "https://github.com/toby67maro/Updates/releases/download/v19.4.0/GDS-MIP-Application-19.4.0-win-x64-Unsigned.msix",
-        "sha256": "a97b99cb19d6117d694d939d52031108baec547517789ecb6ae4fc894d8e0daa"
+        "installer": "GDS-MIP-Application-19.5.0-win-x64-Unsigned.msix",
+        "url": "https://github.com/toby67maro/Updates/releases/download/v19.5.0/GDS-MIP-Application-19.5.0-win-x64-Unsigned.msix",
+        "sha256": "68a5436c46be5c710db9e2e011ffd65db5a8c2d6c8f9e7beccfad8141c231f7f"
       }
     }
   }
