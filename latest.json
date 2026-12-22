@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "20.2.0",
-      "installer": "GDS-MIP-Application-20.2.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v20.2.0/GDS-MIP-Application-20.2.0-win-x64-Setup.exe",
-      "sha256": "47294958a0be682d8473e4634ab587a83b4a8d14bf64c36401389b200ac2080e",
-      "notes": "Release date: 2026-12-22. No new permission; schema V0026 (one new table); Navigation marker 45 (unchanged). Decisions L-282 and L-283.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v20.2.0",
+      "version": "20.3.0",
+      "installer": "GDS-MIP-Application-20.3.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v20.3.0/GDS-MIP-Application-20.3.0-win-x64-Setup.exe",
+      "sha256": "772f94138a2dd2367bd7f34e4048f7ba55eee36b11b2796c8c2be3032d0cfbc5",
+      "notes": "Release date: 2026-12-22. No new permission; no schema change (still V0026); Navigation marker 45 (unchanged). Decision L-284.\r\n\r\nThis release finishes the seven things 20.0.0 built smaller than its plan. All of it is on **GRC › Assurance › Compliance Audits**\r\nand **Compliance Report** unless noted.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v20.3.0",
       "minimumVersion": null,
       "msix": {
-        "installer": "GDS-MIP-Application-20.2.0-win-x64-Unsigned.msix",
-        "url": "https://github.com/toby67maro/Updates/releases/download/v20.2.0/GDS-MIP-Application-20.2.0-win-x64-Unsigned.msix",
-        "sha256": "71221ef9e2b26306f0781c24278ddbd7fbde4c923538a0c39c4ccdae1983b78e"
+        "installer": "GDS-MIP-Application-20.3.0-win-x64-Unsigned.msix",
+        "url": "https://github.com/toby67maro/Updates/releases/download/v20.3.0/GDS-MIP-Application-20.3.0-win-x64-Unsigned.msix",
+        "sha256": "468f2ec8bb26d01e6004b40c84f99fd89c1f7416aa12f9a131dc9892709685e4"
       }
     }
   }
