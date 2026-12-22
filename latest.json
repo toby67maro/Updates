@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "19.10.0",
-      "installer": "GDS-MIP-Application-19.10.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v19.10.0/GDS-MIP-Application-19.10.0-win-x64-Setup.exe",
-      "sha256": "b8314d1f9e6e881d0c65698fc99d9842b271e4b5e79c46e0fb7b30495d30dc25",
-      "notes": "Release date: 2026-12-21. No schema change (still V0025); Navigation marker 44. Decisions L-278 and L-279. As Toby asked, 19.7.0\r\n(Defender), 19.8.0 (Purview), 19.9.0 (Teams) and 19.10.0 (SharePoint) ship as this one release, so version 20.0.0 can start. It also\r\ncloses the other Microsoft portal gaps that docs/layout/PORTAL_ACTIONS.md listed, adds the app registration choices, lets you buy, change\r\nand cancel licenses through Pax8, and fixes what Toby found while testing the baseline and specification pages.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v19.10.0",
+      "version": "20.0.0",
+      "installer": "GDS-MIP-Application-20.0.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v20.0.0/GDS-MIP-Application-20.0.0-win-x64-Setup.exe",
+      "sha256": "b8c4531104dbc840e7030e55d8852a121b05fef3dca6f1e4f514053efcb211a6",
+      "notes": "Release date: 2026-12-21. No schema change (still V0025); Navigation marker 45. Decision L-280; plan: [V20_PLAN.md](../V20_PLAN.md).\r\nYou choose a customer and a framework (HIPAA, for example) and the application fills out the audit from the latest scan: for each\r\nrequirement, whether it is satisfied, where that answer came from, and the evidence behind it. It works for every framework in the\r\nlibrary (280), and it produces a report for the customer's executive team as Word, PDF, Excel or CSV.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v20.0.0",
       "minimumVersion": null,
       "msix": {
-        "installer": "GDS-MIP-Application-19.10.0-win-x64-Unsigned.msix",
-        "url": "https://github.com/toby67maro/Updates/releases/download/v19.10.0/GDS-MIP-Application-19.10.0-win-x64-Unsigned.msix",
-        "sha256": "ee6c85616bf47c152fc0d3ba4a3cc38ef8e3b10d3e5f26d66911fb7c33362e40"
+        "installer": "GDS-MIP-Application-20.0.0-win-x64-Unsigned.msix",
+        "url": "https://github.com/toby67maro/Updates/releases/download/v20.0.0/GDS-MIP-Application-20.0.0-win-x64-Unsigned.msix",
+        "sha256": "f864d46e008347f07e8d4dabd290590e672edea60ae765df69c5a12cfa214854"
       }
     }
   }
