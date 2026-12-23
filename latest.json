@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "20.5.0",
-      "installer": "GDS-MIP-Application-20.5.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v20.5.0/GDS-MIP-Application-20.5.0-win-x64-Setup.exe",
-      "sha256": "c451a08e3fc41bd2bcfcdcce4c60552cb309bc2e434f42e6f2edf181e98a2d53",
-      "notes": "Release date: 2026-12-22. New Microsoft permissions: run **Update Permissions** once per tenant (Tenant Registration). No schema change\r\n(still V0026); Navigation marker 46. Decisions L-285 to L-304.\r\n\r\nEverything not yet shipped, in one release. It includes the new first-run setup planned as 20.4.0, which was never released on its own.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v20.5.0",
+      "version": "20.6.0",
+      "installer": "GDS-MIP-Application-20.6.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v20.6.0/GDS-MIP-Application-20.6.0-win-x64-Setup.exe",
+      "sha256": "a34fc3e58eba6e0d57c4c619570f71b8670f957b3491bfcc2eb1e1dd3eedc505",
+      "notes": "Release date: 2026-12-23. New Microsoft permissions: run **Update Permissions** once per tenant and give consent (Tenant Registration).\r\nSchema V0027 (one new table, triggers and an index); Navigation marker 47. Decisions L-305 to L-337.\r\n\r\nBuilt from the [20.6.0 proposal](../proposals/20.6.0.md), approved on 2026-12-22.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v20.6.0",
       "minimumVersion": null,
       "msix": {
-        "installer": "GDS-MIP-Application-20.5.0-win-x64-Unsigned.msix",
-        "url": "https://github.com/toby67maro/Updates/releases/download/v20.5.0/GDS-MIP-Application-20.5.0-win-x64-Unsigned.msix",
-        "sha256": "a58f29243685965c9b2fe59f72f9d8e7fd2b50ce986ea8e989dd46ed1ed72c46"
+        "installer": "GDS-MIP-Application-20.6.0-win-x64-Unsigned.msix",
+        "url": "https://github.com/toby67maro/Updates/releases/download/v20.6.0/GDS-MIP-Application-20.6.0-win-x64-Unsigned.msix",
+        "sha256": "77cfae6285acf3a4bbd7b716f1d0dd0e057298790745897343c0df8923ee732c"
       }
     }
   }
