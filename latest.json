@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "20.3.0",
-      "installer": "GDS-MIP-Application-20.3.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v20.3.0/GDS-MIP-Application-20.3.0-win-x64-Setup.exe",
-      "sha256": "772f94138a2dd2367bd7f34e4048f7ba55eee36b11b2796c8c2be3032d0cfbc5",
-      "notes": "Release date: 2026-12-22. No new permission; no schema change (still V0026); Navigation marker 45 (unchanged). Decision L-284.\r\n\r\nThis release finishes the seven things 20.0.0 built smaller than its plan. All of it is on **GRC › Assurance › Compliance Audits**\r\nand **Compliance Report** unless noted.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v20.3.0",
+      "version": "20.5.0",
+      "installer": "GDS-MIP-Application-20.5.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v20.5.0/GDS-MIP-Application-20.5.0-win-x64-Setup.exe",
+      "sha256": "c451a08e3fc41bd2bcfcdcce4c60552cb309bc2e434f42e6f2edf181e98a2d53",
+      "notes": "Release date: 2026-12-22. New Microsoft permissions: run **Update Permissions** once per tenant (Tenant Registration). No schema change\r\n(still V0026); Navigation marker 46. Decisions L-285 to L-304.\r\n\r\nEverything not yet shipped, in one release. It includes the new first-run setup planned as 20.4.0, which was never released on its own.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v20.5.0",
       "minimumVersion": null,
       "msix": {
-        "installer": "GDS-MIP-Application-20.3.0-win-x64-Unsigned.msix",
-        "url": "https://github.com/toby67maro/Updates/releases/download/v20.3.0/GDS-MIP-Application-20.3.0-win-x64-Unsigned.msix",
-        "sha256": "468f2ec8bb26d01e6004b40c84f99fd89c1f7416aa12f9a131dc9892709685e4"
+        "installer": "GDS-MIP-Application-20.5.0-win-x64-Unsigned.msix",
+        "url": "https://github.com/toby67maro/Updates/releases/download/v20.5.0/GDS-MIP-Application-20.5.0-win-x64-Unsigned.msix",
+        "sha256": "a58f29243685965c9b2fe59f72f9d8e7fd2b50ce986ea8e989dd46ed1ed72c46"
       }
     }
   }
