@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "20.7.0",
-      "installer": "GDS-MIP-Application-20.7.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v20.7.0/GDS-MIP-Application-20.7.0-win-x64-Setup.exe",
-      "sha256": "f87c2887025cc8bd92c673cfce830fedccf5f356c7a66f465baad2ac021452e5",
-      "notes": "Release date: 2026-12-24. New Microsoft permissions: run **Update Permissions** once per tenant and give consent (Tenant Registration).\r\nNo schema change (still V0027); Navigation marker 47 (unchanged). Decisions L-339 to L-348.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v20.7.0",
+      "version": "20.8.0",
+      "installer": "GDS-MIP-Application-20.8.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v20.8.0/GDS-MIP-Application-20.8.0-win-x64-Setup.exe",
+      "sha256": "e33f73ecc4ae52dd03afb36e78b31ec09c643f2ac363c5d4d729dc33eca9ea97",
+      "notes": "Release date: 2026-12-25. New Microsoft permissions: run **Update Permissions** once per tenant and give consent (Tenant Registration).\r\nNo schema change (still V0027); Navigation marker 47 (unchanged). Decisions L-349 to L-362.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v20.8.0",
       "minimumVersion": null,
       "msix": {
-        "installer": "GDS-MIP-Application-20.7.0-win-x64-Unsigned.msix",
-        "url": "https://github.com/toby67maro/Updates/releases/download/v20.7.0/GDS-MIP-Application-20.7.0-win-x64-Unsigned.msix",
-        "sha256": "ed3cc7297c1345aee64c84e72cfe928f5e26b420b564953a681c443e9df32a8c"
+        "installer": "GDS-MIP-Application-20.8.0-win-x64-Unsigned.msix",
+        "url": "https://github.com/toby67maro/Updates/releases/download/v20.8.0/GDS-MIP-Application-20.8.0-win-x64-Unsigned.msix",
+        "sha256": "aa6631eef9327f8e807ba07b1d1eb3ccd85e388b421f51ddc11403a3b769a9af"
       }
     }
   }
