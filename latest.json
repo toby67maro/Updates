@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "21.0.0",
-      "installer": "GDS-MIP-Application-21.0.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v21.0.0/GDS-MIP-Application-21.0.0-win-x64-Setup.exe",
-      "sha256": "fbb8091237d0372988a5d8160dcc655c35247354f4d0e55a18dec6452aeb4467",
-      "notes": "Release date: 2026-12-25. No new Microsoft Graph permission. **Azure changes need a new Lighthouse template and two roles per customer** (below).\r\nNo schema change (still V0027); Navigation marker 47 (unchanged). Decisions L-363 to L-369.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v21.0.0",
+      "version": "21.1.0",
+      "installer": "GDS-MIP-Application-21.1.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v21.1.0/GDS-MIP-Application-21.1.0-win-x64-Setup.exe",
+      "sha256": "69b6dcc795407c327dc39d39c2fafee18920bbe83fa0ffd2dd50fd7cbb65ec53",
+      "notes": "Release date: 2026-12-25. No new Microsoft Graph permission, **no new Lighthouse template and no new role** beyond 21.0.0.\r\nNo schema change (still V0027); Navigation marker 47 (unchanged). Decisions L-370 to L-375.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v21.1.0",
       "minimumVersion": null,
       "msix": {
-        "installer": "GDS-MIP-Application-21.0.0-win-x64-Unsigned.msix",
-        "url": "https://github.com/toby67maro/Updates/releases/download/v21.0.0/GDS-MIP-Application-21.0.0-win-x64-Unsigned.msix",
-        "sha256": "d7ce98e5e5b5dcd169ed3ea4f1298cf6f1a6d0c0810bcd899622675b2b296104"
+        "installer": "GDS-MIP-Application-21.1.0-win-x64-Unsigned.msix",
+        "url": "https://github.com/toby67maro/Updates/releases/download/v21.1.0/GDS-MIP-Application-21.1.0-win-x64-Unsigned.msix",
+        "sha256": "5e1cfaf8d6a01000d7f6442df6a8eb3fecbea026c5bd10c11d16102f965ec24b"
       }
     }
   }
