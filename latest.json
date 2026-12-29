@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "21.2.2",
-      "installer": "GDS-MIP-Application-21.2.2-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v21.2.2/GDS-MIP-Application-21.2.2-win-x64-Setup.exe",
-      "sha256": "af1028a53d97d731c16b79d04e780afd496b1a5f4c737d0dc70ffb096f59f079",
-      "notes": "Release date: 2026-12-29. No new Microsoft Graph permission, no new Azure role and no database change (still V0027); Navigation marker 47 (unchanged). Decisions L-389 and L-390.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v21.2.2",
+      "version": "21.3.0",
+      "installer": "GDS-MIP-Application-21.3.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v21.3.0/GDS-MIP-Application-21.3.0-win-x64-Setup.exe",
+      "sha256": "955c1d43299a965b1a6b6192b25e6850e9407703d10474a9156061e4bfaa43fd",
+      "notes": "Release date: 2026-12-29. No new Microsoft Graph permission and no new role. Schema V0028: one index, added by setup.\r\nDecisions L-391 to L-398.",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v21.3.0",
       "minimumVersion": null,
       "msix": {
-        "installer": "GDS-MIP-Application-21.2.2-win-x64-Unsigned.msix",
-        "url": "https://github.com/toby67maro/Updates/releases/download/v21.2.2/GDS-MIP-Application-21.2.2-win-x64-Unsigned.msix",
-        "sha256": "79232df8d9c472b2c4c51ec57c013d8e55e7584f968a3ced56ce67ec48a25960"
+        "installer": "GDS-MIP-Application-21.3.0-win-x64-Unsigned.msix",
+        "url": "https://github.com/toby67maro/Updates/releases/download/v21.3.0/GDS-MIP-Application-21.3.0-win-x64-Unsigned.msix",
+        "sha256": "4099d1fc4b2dc315fc138ba60a5352b0a74b7551081dbaf1b190b8b05c042d1a"
       }
     }
   }
