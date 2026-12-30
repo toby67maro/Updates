@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "21.3.0",
-      "installer": "GDS-MIP-Application-21.3.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v21.3.0/GDS-MIP-Application-21.3.0-win-x64-Setup.exe",
-      "sha256": "955c1d43299a965b1a6b6192b25e6850e9407703d10474a9156061e4bfaa43fd",
-      "notes": "Release date: 2026-12-29. No new Microsoft Graph permission and no new role. Schema V0028: one index, added by setup.\r\nDecisions L-391 to L-398.",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v21.3.0",
+      "version": "22.0.0",
+      "installer": "GDS-MIP-Application-22.0.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v22.0.0/GDS-MIP-Application-22.0.0-win-x64-Setup.exe",
+      "sha256": "9e180429e7e1c5b7bd01e00a24f0ecd4c39ed9b19887b358211aabd95933ee52",
+      "notes": "Release date: 2026-12-30. No new role. Schema V0029: columns for numbers over time and an index for the audit log. Navigation marker 48.\r\nDecisions L-399 to L-417.\r\n\r\n> [!IMPORTANT]\r\n> **Until both tests in the test tenant GDS Lab have passed, nobody rolls back settings at a customer.** The tests are the speed test and the rollback test\r\n> ([steps](../testing/22.0.0-gds-lab.md)). Backups only read. **Nothing in this release was tested against a real tenant.**",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v22.0.0",
       "minimumVersion": null,
       "msix": {
-        "installer": "GDS-MIP-Application-21.3.0-win-x64-Unsigned.msix",
-        "url": "https://github.com/toby67maro/Updates/releases/download/v21.3.0/GDS-MIP-Application-21.3.0-win-x64-Unsigned.msix",
-        "sha256": "4099d1fc4b2dc315fc138ba60a5352b0a74b7551081dbaf1b190b8b05c042d1a"
+        "installer": "GDS-MIP-Application-22.0.0-win-x64-Unsigned.msix",
+        "url": "https://github.com/toby67maro/Updates/releases/download/v22.0.0/GDS-MIP-Application-22.0.0-win-x64-Unsigned.msix",
+        "sha256": "a71407c7b30ac5428cb24548d329c3d5fbda2cdc96bb63680adaa0e1ab438a6b"
       }
     }
   }
