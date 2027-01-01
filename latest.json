@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "22.0.0",
-      "installer": "GDS-MIP-Application-22.0.0-win-x64-Setup.exe",
-      "url": "https://github.com/toby67maro/Updates/releases/download/v22.0.0/GDS-MIP-Application-22.0.0-win-x64-Setup.exe",
-      "sha256": "9e180429e7e1c5b7bd01e00a24f0ecd4c39ed9b19887b358211aabd95933ee52",
-      "notes": "Release date: 2026-12-30. No new role. Schema V0029: columns for numbers over time and an index for the audit log. Navigation marker 48.\r\nDecisions L-399 to L-417.\r\n\r\n> [!IMPORTANT]\r\n> **Until both tests in the test tenant GDS Lab have passed, nobody rolls back settings at a customer.** The tests are the speed test and the rollback test\r\n> ([steps](../testing/22.0.0-gds-lab.md)). Backups only read. **Nothing in this release was tested against a real tenant.**",
-      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v22.0.0",
+      "version": "22.1.0",
+      "installer": "GDS-MIP-Application-22.1.0-win-x64-Setup.exe",
+      "url": "https://github.com/toby67maro/Updates/releases/download/v22.1.0/GDS-MIP-Application-22.1.0-win-x64-Setup.exe",
+      "sha256": "d59164138854cc5e96309665a7c9b3b9ed4f23907d548fe64fd2fa07e7f0946b",
+      "notes": "Release date: 2027-01-01. No new role, no new permission, no change to the database (schema V0029).\r\nDecisions L-418 to L-428. This is the version that the notes of 22.0.0 call 22.0.1.\r\n\r\n> [!IMPORTANT]\r\n> **Rolling back settings now works only in the test tenant GDS Lab.** The application refuses it everywhere else until both tests there have passed\r\n> ([steps](../testing/22.0.0-gds-lab.md)). 22.0.0 only asked people not to do it, so **update every computer**. Backups work as before.\r\n> **Nothing in this release was tested against a real tenant.**",
+      "notesUrl": "https://github.com/toby67maro/Updates/releases/tag/v22.1.0",
       "minimumVersion": null,
       "msix": {
-        "installer": "GDS-MIP-Application-22.0.0-win-x64-Unsigned.msix",
-        "url": "https://github.com/toby67maro/Updates/releases/download/v22.0.0/GDS-MIP-Application-22.0.0-win-x64-Unsigned.msix",
-        "sha256": "a71407c7b30ac5428cb24548d329c3d5fbda2cdc96bb63680adaa0e1ab438a6b"
+        "installer": "GDS-MIP-Application-22.1.0-win-x64-Unsigned.msix",
+        "url": "https://github.com/toby67maro/Updates/releases/download/v22.1.0/GDS-MIP-Application-22.1.0-win-x64-Unsigned.msix",
+        "sha256": "da53403e7d8f9bf40a392c52a4bf2d314db48427daf9f5ecc6a7de9a9176bc80"
       }
     }
   }
